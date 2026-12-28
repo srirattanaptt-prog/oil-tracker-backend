@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-29 02:00:51",
-  "thbSgdRate": 26.1594,
+  "timestamp": "2026-12-29 03:00:51",
+  "thbSgdRate": 26.1559,
   "dFx": 0.0,
-  "dieselMopsDiff": -9.15,
-  "g95MopsDiff": -1.36,
+  "dieselMopsDiff": -8.32,
+  "g95MopsDiff": -1.15,
   "eppoDieselMargin": 2.0,
   "eppoG95Margin": 3.35
 }
